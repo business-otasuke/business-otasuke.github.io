@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://business-otasuke.jp/sitemap.xml
