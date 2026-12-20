@@ -11,6 +11,7 @@ a{color:inherit}
 header.site{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,0,0,.06)}
 header.site .in{max-width:1320px;margin:0 auto;height:76px;padding:0 28px;display:flex;align-items:center;gap:28px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1.25;flex:0 0 auto}
+.logo .mk{width:40px;height:40px;display:block;flex:0 0 auto}
 .logo i{width:34px;height:34px;border-radius:9px;background:var(--red);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-size:15px;font-family:"Montserrat",sans-serif}
 .logo b{display:block;font-size:19px;letter-spacing:.06em}
 .logo span{display:block;font-size:11px;color:var(--sub);letter-spacing:.08em}
