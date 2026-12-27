@@ -208,8 +208,6 @@ footer .copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
 .mv .tag{font-size:clamp(17px,2vw,24px);font-weight:700;letter-spacing:.22em;margin:6px 0 34px;opacity:0;animation:up 1s 1.3s ease forwards}
 .mv .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;opacity:0;animation:up 1s 1.6s ease forwards}
 .mv .btn.line{color:#fff;border-color:#fff}.mv .btn.line:hover{background:#fff;color:var(--red)}
-.mv .scroll{position:absolute;left:50%;bottom:26px;translate:-50% 0;z-index:2;font-size:14px;letter-spacing:.3em;display:flex;flex-direction:column;align-items:center;gap:8px}
-.mv .scroll::after{content:"";width:1px;height:54px;background:#fff;animation:sc 2s infinite}
 @keyframes up{to{opacity:1;translate:0 0}}
 
 /* スクロールでせり上がる弧と、流れる写真 */
