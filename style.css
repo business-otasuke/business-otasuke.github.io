@@ -219,7 +219,7 @@ footer .copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
 @keyframes rise{from{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}to{transform:translateY(-110vh) rotate(180deg);opacity:0}}
 .msg .wrap{position:relative;z-index:2;text-align:center}
 .msg .en{font-size:15px;font-weight:600;color:#ffc4d4}
-.msg h2{margin:12px 0 26px;font-size:clamp(24px,2.6vw,38px);letter-spacing:.1em;line-height:1.55}
+.msg h2{margin:12px 0 26px;font-size:clamp(min(36px,8.6vw),3.9vw,57px);letter-spacing:.08em;line-height:1.45}
 .msg p{max-width:760px;margin:0 auto 14px;color:#ffeaf1;font-size:17px;line-height:2.2}
 .msg .btn{margin-top:22px}
 .msg{min-height:100vh;padding-bottom:150px}
