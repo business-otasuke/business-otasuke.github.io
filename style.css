@@ -245,7 +245,7 @@ footer .copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
  .mv{min-height:600px;height:92vh}
  .mv .shapes .sh:nth-child(3n){display:none}
  .mv .in{padding-top:64px}
- .mv h1{font-size:9.4vw;letter-spacing:.02em}
+ .mv h1{font-size:7.9vw;letter-spacing:.02em}
  .mv .tag{font-size:4.1vw;letter-spacing:.06em}
  .msg{padding-top:100px}
  .msg{min-height:auto;padding-bottom:0}
